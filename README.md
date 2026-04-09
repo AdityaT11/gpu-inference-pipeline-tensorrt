@@ -1,39 +1,40 @@
-<<<<<<< HEAD
-# gpu-inference-pipeline-tensorrt
-End-to-end ML inference optimization using ONNX Runtime with GPU acceleration and latency benchmarking
-=======
-# GPU-Accelerated Deep Learning Inference Pipeline
+# 🚀 GPU-Accelerated Deep Learning Inference Pipeline
 
-## Overview
-This project demonstrates an end-to-end pipeline for optimizing deep learning inference using ONNX Runtime and GPU acceleration.
+## 📌 Overview
+This project demonstrates an end-to-end deep learning inference pipeline optimized for performance using ONNX Runtime with CPU and GPU execution.
 
-## Features
-- PyTorch model training
-- ONNX model export
-- ONNX Runtime inference (CPU & GPU)
-- Performance benchmarking
+## ⚡ Key Features
+- PyTorch model training (MNIST)
+- Model export to ONNX format
+- Inference using ONNX Runtime
+- CPU vs GPU latency benchmarking
+- Performance analysis and system-level insights
 
-## Results
+## 📊 Benchmark Results
+
 | Runtime | Latency |
 |--------|--------|
 | CPU ONNX | ~0.026 ms |
 | GPU ONNX | ~0.063 ms |
 
-## Key Insights
+## 🧠 Key Insights
 - GPU introduces overhead for small models
-- CPU can outperform GPU for lightweight workloads
-- GPU benefits increase with larger models
+- CPU outperforms GPU for lightweight workloads
+- GPU becomes beneficial for large-scale models
 
-## Tech Stack
+## 🏗️ Pipeline Architecture
+PyTorch → ONNX → ONNX Runtime → CPU/GPU Benchmark
+
+## 🛠️ Tech Stack
 - PyTorch
 - ONNX
 - ONNX Runtime
-- CUDA (via ONNX Runtime GPU)
+- CUDA (via GPU execution provider)
 
-## How to Run
+## ▶️ How to Run
+
 ```bash
 pip install -r requirements.txt
 python train.py
 python onnx_inference.py
 python benchmark.py
->>>>>>> 735ed7e (GPU inference pipeline project)
